@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3f42827093cb814a81fdd49f80f2418f-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261014T134900Z
 DTSTART:20261012T123000Z
 DTEND:20261012T130000Z
 SUMMARY:🏋️ W1-1 周一 A课 推+核心抗伸展
@@ -54,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb814aa1e2f7bdc0a563b6-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261014T145200Z
 DTSTART:20261014T123000Z
 DTEND:20261014T130000Z
 SUMMARY:🏋️ W1-2 周三 B课 拉+核心抗旋转
@@ -88,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb814c8de8f26fc2559194-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261020T142800Z
 DTSTART:20261016T123000Z
 DTEND:20261016T130000Z
 SUMMARY:🏋️ W1-3 周五 A课 推+核心抗伸展
@@ -122,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb81238b23f288a901ae8c-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261020T152700Z
 DTSTART:20261019T123000Z
 DTEND:20261019T130000Z
 SUMMARY:🏋️ W2-1 周一 B课 拉+核心抗旋转
@@ -156,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb813c8f83ce2447b99c59-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261025T040900Z
 DTSTART:20261021T123000Z
 DTEND:20261021T130000Z
 SUMMARY:🏋️ W2-2 周三 A课 推+核心抗伸展
@@ -190,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb81d492a4e11be573f111-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261026T135800Z
 DTSTART:20261023T123000Z
 DTEND:20261023T130000Z
 SUMMARY:🏋️ W2-3 · 周五 B课 拉+核心抗旋转
@@ -224,7 +224,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb81e4a06df26b76564a82-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261028T133600Z
 DTSTART:20261026T123000Z
 DTEND:20261026T131000Z
 SUMMARY:🏋️ W3-1 · 周一 A课 推+核心抗伸展
@@ -259,7 +259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb81678bced409ef80ae34-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261101T040700Z
 DTSTART:20261028T123000Z
 DTEND:20261028T131000Z
 SUMMARY:🏋️ W3-2 · 周三 B课 拉+核心抗旋转
@@ -293,7 +293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb81dbaf9cde4b71a5d007-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261104T140600Z
 DTSTART:20261030T123000Z
 DTEND:20261030T131000Z
 SUMMARY:🏋️ W3-3 · 周五 A课 推+核心抗伸展
@@ -328,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb815e915de462c1dc3c7f-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261106T141300Z
 DTSTART:20261102T123000Z
 DTEND:20261102T131200Z
 SUMMARY:🏋️ W4-1 · 周一 B课 拉+核心抗旋转
@@ -363,7 +363,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb816688b6db59c2d0e7dd-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261109T135500Z
 DTSTART:20261104T123000Z
 DTEND:20261104T131200Z
 SUMMARY:🏋️ W4-2 · 周三 A课 推+核心抗伸展
@@ -398,7 +398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f42827093cb8116a456edeb2374a2fa-fitness-workout
-DTSTAMP:20261110T000557Z
+DTSTAMP:20261009T134400Z
 DTSTART:20261106T123000Z
 DTEND:20261106T131200Z
 SUMMARY:🏋️ W4-3 · 周五 B课 拉+核心抗旋转（收官）
@@ -427,6 +427,6322 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER;RELATED=START:PT102M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81d6b269c467e6f56bd1-fitness-workout
+DTSTAMP:20261129T162900Z
+DTSTART:20261207T123000Z
+DTEND:20261207T131500Z
+SUMMARY:🏋️ 2026-12-07｜W01｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：1–2组；健腹轮仅1组\n离心节奏：动
+ 态回放约2秒；静态不适用；核心/健腹轮见正文\n目标
+ 强度：RIR 4（每组做完后还剩几次力竭）\n健腹轮档位
+ ：靠墙\n\n【健腹轮要点】靠墙推出：面向墙站立，双
+ 手握轮推向墙面，身体前倾后收回。腰一旦塌就立刻停
+ 止该组。\n\n【练后】1 小时内补充蛋白质 30-40g，并在 N
+ otion 打卡日志里记录实际组数与 RIR。\nNotion 原页面：ht
+ tps://app.notion.com/p/2026-12-07-W01-A-4142827093cb81d6b269c467e6f56bd1
+URL:https://app.notion.com/p/2026-12-07-W01-A-4142827093cb81d6b269c467e6f
+ 56bd1
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-07｜W01｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT105M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb810a8d7af28da5e79414-fitness-workout
+DTSTAMP:20261129T164200Z
+DTSTART:20261208T123000Z
+DTEND:20261208T131500Z
+SUMMARY:🏋️ 2026-12-08｜W01｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：1–2组；健腹轮仅1组\n离心节奏：动
+ 态回放约2秒；静态不适用；核心/健腹轮见正文\n目标
+ 强度：RIR 4（每组做完后还剩几次力竭）\n健腹轮档位
+ ：不适用\n\n【健腹轮要点】全程腰不能塌，塌了就退
+ 回上一档。\n\n【练后】1 小时内补充蛋白质 30-40g，并
+ 在 Notion 打卡日志里记录实际组数与 RIR。\nNotion 原页面
+ ：https://app.notion.com/p/2026-12-08-W01-B-4142827093cb810a8d7af28da5e
+ 79414
+URL:https://app.notion.com/p/2026-12-08-W01-B-4142827093cb810a8d7af28da5e
+ 79414
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-08｜W01｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT105M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81958267c451f2e4a17c-fitness-workout
+DTSTAMP:20261129T164200Z
+DTSTART:20261209T123000Z
+DTEND:20261209T130000Z
+SUMMARY:🏋️ 2026-12-09｜W01｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-09-W01-4142827093cb8195
+ 8267c451f2e4a17c
+URL:https://app.notion.com/p/2026-12-09-W01-4142827093cb81958267c451f2e4a
+ 17c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-09｜W01｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8111bcfed4d0da455dce-fitness-workout
+DTSTAMP:20261129T164200Z
+DTSTART:20261210T123000Z
+DTEND:20261210T131500Z
+SUMMARY:🏋️ 2026-12-10｜W01｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：1–2组；健腹轮仅1组\n离心节奏：动
+ 态回放约2秒；静态不适用；核心/健腹轮见正文\n目标
+ 强度：RIR 4（每组做完后还剩几次力竭）\n健腹轮档位
+ ：不适用\n\n【健腹轮要点】全程腰不能塌，塌了就退
+ 回上一档。\n\n【练后】1 小时内补充蛋白质 30-40g，并
+ 在 Notion 打卡日志里记录实际组数与 RIR。\nNotion 原页面
+ ：https://app.notion.com/p/2026-12-10-W01-C-4142827093cb8111bcfed4d0da4
+ 55dce
+URL:https://app.notion.com/p/2026-12-10-W01-C-4142827093cb8111bcfed4d0da4
+ 55dce
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-10｜W01｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT105M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81a2b9ffe391a35ce14d-fitness-workout
+DTSTAMP:20261129T164200Z
+DTSTART:20261211T123000Z
+DTEND:20261211T130000Z
+SUMMARY:🏋️ 2026-12-11｜W01｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-11-W01-4142827093cb81a2
+ b9ffe391a35ce14d
+URL:https://app.notion.com/p/2026-12-11-W01-4142827093cb81a2b9ffe391a35ce
+ 14d
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-11｜W01｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81e5b87ac4cbb74377e1-fitness-workout
+DTSTAMP:20261129T164200Z
+DTSTART:20261212T123000Z
+DTEND:20261212T131500Z
+SUMMARY:🏋️ 2026-12-12｜W01｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：1–2组；健腹轮仅1组\n离心节奏：动
+ 态回放约2秒；静态不适用；核心/健腹轮见正文\n目标
+ 强度：RIR 4（每组做完后还剩几次力竭）\n健腹轮档位
+ ：不适用\n\n【健腹轮要点】全程腰不能塌，塌了就退
+ 回上一档。\n\n【练后】1 小时内补充蛋白质 30-40g，并
+ 在 Notion 打卡日志里记录实际组数与 RIR。\nNotion 原页面
+ ：https://app.notion.com/p/2026-12-12-W01-D-4142827093cb81e5b87ac4cbb74
+ 377e1
+URL:https://app.notion.com/p/2026-12-12-W01-D-4142827093cb81e5b87ac4cbb74
+ 377e1
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-12｜W01｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT105M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8110bcf8e324c228871c-fitness-workout
+DTSTAMP:20261129T164200Z
+DTSTART:20261213T123000Z
+DTEND:20261213T130000Z
+SUMMARY:🏋️ 2026-12-13｜W01｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-13-W01-4142827093cb8110
+ bcf8e324c228871c
+URL:https://app.notion.com/p/2026-12-13-W01-4142827093cb8110bcf8e324c2288
+ 71c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-13｜W01｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8105b1b1d33ab066c93d-fitness-workout
+DTSTAMP:20261129T164200Z
+DTSTART:20261214T123000Z
+DTEND:20261214T131500Z
+SUMMARY:🏋️ 2026-12-14｜W02｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：1–2组；健腹轮仅1组\n离心节奏：动
+ 态回放约2秒；静态不适用；核心/健腹轮见正文\n目标
+ 强度：RIR 4（每组做完后还剩几次力竭）\n健腹轮档位
+ ：靠墙\n\n【健腹轮要点】靠墙推出：面向墙站立，双
+ 手握轮推向墙面，身体前倾后收回。腰一旦塌就立刻停
+ 止该组。\n\n【练后】1 小时内补充蛋白质 30-40g，并在 N
+ otion 打卡日志里记录实际组数与 RIR。\nNotion 原页面：ht
+ tps://app.notion.com/p/2026-12-14-W02-A-4142827093cb8105b1b1d33ab066c93d
+URL:https://app.notion.com/p/2026-12-14-W02-A-4142827093cb8105b1b1d33ab06
+ 6c93d
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-14｜W02｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT105M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81e4bd6aeced7cc03506-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261215T123000Z
+DTEND:20261215T131500Z
+SUMMARY:🏋️ 2026-12-15｜W02｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：1–2组；健腹轮仅1组\n离心节奏：动
+ 态回放约2秒；静态不适用；核心/健腹轮见正文\n目标
+ 强度：RIR 4（每组做完后还剩几次力竭）\n健腹轮档位
+ ：不适用\n\n【健腹轮要点】全程腰不能塌，塌了就退
+ 回上一档。\n\n【练后】1 小时内补充蛋白质 30-40g，并
+ 在 Notion 打卡日志里记录实际组数与 RIR。\nNotion 原页面
+ ：https://app.notion.com/p/2026-12-15-W02-B-4142827093cb81e4bd6aeced7cc
+ 03506
+URL:https://app.notion.com/p/2026-12-15-W02-B-4142827093cb81e4bd6aeced7cc
+ 03506
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-15｜W02｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT105M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8190b410c2203f4786b1-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261216T123000Z
+DTEND:20261216T130000Z
+SUMMARY:🏋️ 2026-12-16｜W02｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-16-W02-4142827093cb8190
+ b410c2203f4786b1
+URL:https://app.notion.com/p/2026-12-16-W02-4142827093cb8190b410c2203f478
+ 6b1
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-16｜W02｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81359a39d4a24efdc9b5-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261217T123000Z
+DTEND:20261217T131500Z
+SUMMARY:🏋️ 2026-12-17｜W02｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：1–2组；健腹轮仅1组\n离心节奏：动
+ 态回放约2秒；静态不适用；核心/健腹轮见正文\n目标
+ 强度：RIR 4（每组做完后还剩几次力竭）\n健腹轮档位
+ ：不适用\n\n【健腹轮要点】全程腰不能塌，塌了就退
+ 回上一档。\n\n【练后】1 小时内补充蛋白质 30-40g，并
+ 在 Notion 打卡日志里记录实际组数与 RIR。\nNotion 原页面
+ ：https://app.notion.com/p/2026-12-17-W02-C-4142827093cb81359a39d4a24ef
+ dc9b5
+URL:https://app.notion.com/p/2026-12-17-W02-C-4142827093cb81359a39d4a24ef
+ dc9b5
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-17｜W02｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT105M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8120869be6c291104ff5-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261218T123000Z
+DTEND:20261218T130000Z
+SUMMARY:🏋️ 2026-12-18｜W02｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-18-W02-4142827093cb8120
+ 869be6c291104ff5
+URL:https://app.notion.com/p/2026-12-18-W02-4142827093cb8120869be6c291104
+ ff5
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-18｜W02｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81d49d56e4e1a8f47274-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261219T123000Z
+DTEND:20261219T131500Z
+SUMMARY:🏋️ 2026-12-19｜W02｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：1–2组；健腹轮仅1组\n离心节奏：动
+ 态回放约2秒；静态不适用；核心/健腹轮见正文\n目标
+ 强度：RIR 4（每组做完后还剩几次力竭）\n健腹轮档位
+ ：不适用\n\n【健腹轮要点】全程腰不能塌，塌了就退
+ 回上一档。\n\n【练后】1 小时内补充蛋白质 30-40g，并
+ 在 Notion 打卡日志里记录实际组数与 RIR。\nNotion 原页面
+ ：https://app.notion.com/p/2026-12-19-W02-D-4142827093cb81d49d56e4e1a8f
+ 47274
+URL:https://app.notion.com/p/2026-12-19-W02-D-4142827093cb81d49d56e4e1a8f
+ 47274
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-19｜W02｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT105M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8165a818e9d76da6a4b8-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261220T123000Z
+DTEND:20261220T130000Z
+SUMMARY:🏋️ 2026-12-20｜W02｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-20-W02-4142827093cb8165
+ a818e9d76da6a4b8
+URL:https://app.notion.com/p/2026-12-20-W02-4142827093cb8165a818e9d76da6a
+ 4b8
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-20｜W02｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81caaae0f8a5eb12d890-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261221T123000Z
+DTEND:20261221T134000Z
+SUMMARY:🏋️ 2026-12-21｜W03｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2026-12-21-W03-A-4142827093cb81caa
+ ae0f8a5eb12d890
+URL:https://app.notion.com/p/2026-12-21-W03-A-4142827093cb81caaae0f8a5eb1
+ 2d890
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-21｜W03｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81ff9d4eeab7dd07625b-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261222T123000Z
+DTEND:20261222T134000Z
+SUMMARY:🏋️ 2026-12-22｜W03｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-22-W03-B-4142827093cb81
+ ff9d4eeab7dd07625b
+URL:https://app.notion.com/p/2026-12-22-W03-B-4142827093cb81ff9d4eeab7dd0
+ 7625b
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-22｜W03｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81e59bacc514bbaac3af-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261223T123000Z
+DTEND:20261223T130000Z
+SUMMARY:🏋️ 2026-12-23｜W03｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-23-W03-4142827093cb81e5
+ 9bacc514bbaac3af
+URL:https://app.notion.com/p/2026-12-23-W03-4142827093cb81e59bacc514bbaac
+ 3af
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-23｜W03｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813bb667c517fec3c15e-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261224T123000Z
+DTEND:20261224T134000Z
+SUMMARY:🏋️ 2026-12-24｜W03｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-24-W03-C-4142827093cb81
+ 3bb667c517fec3c15e
+URL:https://app.notion.com/p/2026-12-24-W03-C-4142827093cb813bb667c517fec
+ 3c15e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-24｜W03｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8121a890edce6ff393ac-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261225T123000Z
+DTEND:20261225T130000Z
+SUMMARY:🏋️ 2026-12-25｜W03｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-25-W03-4142827093cb8121
+ a890edce6ff393ac
+URL:https://app.notion.com/p/2026-12-25-W03-4142827093cb8121a890edce6ff39
+ 3ac
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-25｜W03｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb815ab8e5d6572cce081a-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261226T123000Z
+DTEND:20261226T134000Z
+SUMMARY:🏋️ 2026-12-26｜W03｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-26-W03-D-4142827093cb81
+ 5ab8e5d6572cce081a
+URL:https://app.notion.com/p/2026-12-26-W03-D-4142827093cb815ab8e5d6572cc
+ e081a
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-26｜W03｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81eba829d135eb6d2f38-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261227T123000Z
+DTEND:20261227T130000Z
+SUMMARY:🏋️ 2026-12-27｜W03｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-27-W03-4142827093cb81eb
+ a829d135eb6d2f38
+URL:https://app.notion.com/p/2026-12-27-W03-4142827093cb81eba829d135eb6d2
+ f38
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-27｜W03｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81b3aa23ea42742e2b08-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261228T123000Z
+DTEND:20261228T134000Z
+SUMMARY:🏋️ 2026-12-28｜W04｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2026-12-28-W04-A-4142827093cb81b3a
+ a23ea42742e2b08
+URL:https://app.notion.com/p/2026-12-28-W04-A-4142827093cb81b3aa23ea42742
+ e2b08
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-28｜W04｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81ecaac9f82a36645ce5-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261229T123000Z
+DTEND:20261229T134000Z
+SUMMARY:🏋️ 2026-12-29｜W04｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-29-W04-B-4142827093cb81
+ ecaac9f82a36645ce5
+URL:https://app.notion.com/p/2026-12-29-W04-B-4142827093cb81ecaac9f82a366
+ 45ce5
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-29｜W04｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813ca572c502ffd4d517-fitness-workout
+DTSTAMP:20261129T164100Z
+DTSTART:20261230T123000Z
+DTEND:20261230T130000Z
+SUMMARY:🏋️ 2026-12-30｜W04｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-30-W04-4142827093cb813c
+ a572c502ffd4d517
+URL:https://app.notion.com/p/2026-12-30-W04-4142827093cb813ca572c502ffd4d
+ 517
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-30｜W04｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81e5a310ea19d72ce548-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20261231T123000Z
+DTEND:20261231T134000Z
+SUMMARY:🏋️ 2026-12-31｜W04｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2026-12-31-W04-C-4142827093cb81
+ e5a310ea19d72ce548
+URL:https://app.notion.com/p/2026-12-31-W04-C-4142827093cb81e5a310ea19d72
+ ce548
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2026-12-31｜W04｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81b4adaee56cb4eb383b-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270101T123000Z
+DTEND:20270101T130000Z
+SUMMARY:🏋️ 2027-01-01｜W04｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-01-W04-4142827093cb81b4
+ adaee56cb4eb383b
+URL:https://app.notion.com/p/2027-01-01-W04-4142827093cb81b4adaee56cb4eb3
+ 83b
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-01｜W04｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8122b0cee10cc59be199-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270102T123000Z
+DTEND:20270102T134000Z
+SUMMARY:🏋️ 2027-01-02｜W04｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-02-W04-D-4142827093cb81
+ 22b0cee10cc59be199
+URL:https://app.notion.com/p/2027-01-02-W04-D-4142827093cb8122b0cee10cc59
+ be199
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-02｜W04｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8168bfabf753f90fd804-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270103T123000Z
+DTEND:20270103T130000Z
+SUMMARY:🏋️ 2027-01-03｜W04｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-03-W04-4142827093cb8168
+ bfabf753f90fd804
+URL:https://app.notion.com/p/2027-01-03-W04-4142827093cb8168bfabf753f90fd
+ 804
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-03｜W04｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81808edff096cea13a23-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270104T123000Z
+DTEND:20270104T134000Z
+SUMMARY:🏋️ 2027-01-04｜W05｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-01-04-W05-A-4142827093cb81808
+ edff096cea13a23
+URL:https://app.notion.com/p/2027-01-04-W05-A-4142827093cb81808edff096cea
+ 13a23
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-04｜W05｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb812586d1f26eadc7217c-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270105T123000Z
+DTEND:20270105T134000Z
+SUMMARY:🏋️ 2027-01-05｜W05｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-05-W05-B-4142827093cb81
+ 2586d1f26eadc7217c
+URL:https://app.notion.com/p/2027-01-05-W05-B-4142827093cb812586d1f26eadc
+ 7217c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-05｜W05｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81a0b6b0ceebf2d10568-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270106T123000Z
+DTEND:20270106T130000Z
+SUMMARY:🏋️ 2027-01-06｜W05｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-06-W05-4142827093cb81a0
+ b6b0ceebf2d10568
+URL:https://app.notion.com/p/2027-01-06-W05-4142827093cb81a0b6b0ceebf2d10
+ 568
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-06｜W05｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81ae8f24d329f769b200-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270107T123000Z
+DTEND:20270107T134000Z
+SUMMARY:🏋️ 2027-01-07｜W05｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-07-W05-C-4142827093cb81
+ ae8f24d329f769b200
+URL:https://app.notion.com/p/2027-01-07-W05-C-4142827093cb81ae8f24d329f76
+ 9b200
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-07｜W05｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81b98c4bfce2afe40832-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270108T123000Z
+DTEND:20270108T130000Z
+SUMMARY:🏋️ 2027-01-08｜W05｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-08-W05-4142827093cb81b9
+ 8c4bfce2afe40832
+URL:https://app.notion.com/p/2027-01-08-W05-4142827093cb81b98c4bfce2afe40
+ 832
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-08｜W05｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8120a17ad38fa16a453f-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270109T123000Z
+DTEND:20270109T134000Z
+SUMMARY:🏋️ 2027-01-09｜W05｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-09-W05-D-4142827093cb81
+ 20a17ad38fa16a453f
+URL:https://app.notion.com/p/2027-01-09-W05-D-4142827093cb8120a17ad38fa16
+ a453f
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-09｜W05｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb815f9ae5ee1ea8b5ec9f-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270110T123000Z
+DTEND:20270110T130000Z
+SUMMARY:🏋️ 2027-01-10｜W05｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-10-W05-4142827093cb815f
+ 9ae5ee1ea8b5ec9f
+URL:https://app.notion.com/p/2027-01-10-W05-4142827093cb815f9ae5ee1ea8b5e
+ c9f
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-10｜W05｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81fc82d9fda711bf58ac-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270111T123000Z
+DTEND:20270111T134000Z
+SUMMARY:🏋️ 2027-01-11｜W06｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-01-11-W06-A-4142827093cb81fc8
+ 2d9fda711bf58ac
+URL:https://app.notion.com/p/2027-01-11-W06-A-4142827093cb81fc82d9fda711b
+ f58ac
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-11｜W06｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8119a250db7a044229da-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270112T123000Z
+DTEND:20270112T134000Z
+SUMMARY:🏋️ 2027-01-12｜W06｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-12-W06-B-4142827093cb81
+ 19a250db7a044229da
+URL:https://app.notion.com/p/2027-01-12-W06-B-4142827093cb8119a250db7a044
+ 229da
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-12｜W06｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813fa021fa2d47f49bdc-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270113T123000Z
+DTEND:20270113T130000Z
+SUMMARY:🏋️ 2027-01-13｜W06｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-13-W06-4142827093cb813f
+ a021fa2d47f49bdc
+URL:https://app.notion.com/p/2027-01-13-W06-4142827093cb813fa021fa2d47f49
+ bdc
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-13｜W06｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81c587ccd8464b3af16d-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270114T123000Z
+DTEND:20270114T134000Z
+SUMMARY:🏋️ 2027-01-14｜W06｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-14-W06-C-4142827093cb81
+ c587ccd8464b3af16d
+URL:https://app.notion.com/p/2027-01-14-W06-C-4142827093cb81c587ccd8464b3
+ af16d
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-14｜W06｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8143ab0ae8b78ed3e87d-fitness-workout
+DTSTAMP:20261129T164000Z
+DTSTART:20270115T123000Z
+DTEND:20270115T130000Z
+SUMMARY:🏋️ 2027-01-15｜W06｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-15-W06-4142827093cb8143
+ ab0ae8b78ed3e87d
+URL:https://app.notion.com/p/2027-01-15-W06-4142827093cb8143ab0ae8b78ed3e
+ 87d
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-15｜W06｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8123b594c1f41ae61e8b-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270116T123000Z
+DTEND:20270116T134000Z
+SUMMARY:🏋️ 2027-01-16｜W06｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-16-W06-D-4142827093cb81
+ 23b594c1f41ae61e8b
+URL:https://app.notion.com/p/2027-01-16-W06-D-4142827093cb8123b594c1f41ae
+ 61e8b
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-16｜W06｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb819ea3b0d3f939b1b775-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270117T123000Z
+DTEND:20270117T130000Z
+SUMMARY:🏋️ 2027-01-17｜W06｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-17-W06-4142827093cb819e
+ a3b0d3f939b1b775
+URL:https://app.notion.com/p/2027-01-17-W06-4142827093cb819ea3b0d3f939b1b
+ 775
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-17｜W06｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8182ba6bf05a98ca9a3b-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270118T123000Z
+DTEND:20270118T134000Z
+SUMMARY:🏋️ 2027-01-18｜W07｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-01-18-W07-A-4142827093cb8182b
+ a6bf05a98ca9a3b
+URL:https://app.notion.com/p/2027-01-18-W07-A-4142827093cb8182ba6bf05a98c
+ a9a3b
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-18｜W07｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8157b112ffa2601ae83a-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270119T123000Z
+DTEND:20270119T134000Z
+SUMMARY:🏋️ 2027-01-19｜W07｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-19-W07-B-4142827093cb81
+ 57b112ffa2601ae83a
+URL:https://app.notion.com/p/2027-01-19-W07-B-4142827093cb8157b112ffa2601
+ ae83a
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-19｜W07｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb812d81e1e53b8df12cbc-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270120T123000Z
+DTEND:20270120T130000Z
+SUMMARY:🏋️ 2027-01-20｜W07｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-20-W07-4142827093cb812d
+ 81e1e53b8df12cbc
+URL:https://app.notion.com/p/2027-01-20-W07-4142827093cb812d81e1e53b8df12
+ cbc
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-20｜W07｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81bf8343c5823b0dd848-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270121T123000Z
+DTEND:20270121T134000Z
+SUMMARY:🏋️ 2027-01-21｜W07｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-21-W07-C-4142827093cb81
+ bf8343c5823b0dd848
+URL:https://app.notion.com/p/2027-01-21-W07-C-4142827093cb81bf8343c5823b0
+ dd848
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-21｜W07｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb812fa466d4b0e40c9692-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270122T123000Z
+DTEND:20270122T130000Z
+SUMMARY:🏋️ 2027-01-22｜W07｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-22-W07-4142827093cb812f
+ a466d4b0e40c9692
+URL:https://app.notion.com/p/2027-01-22-W07-4142827093cb812fa466d4b0e40c9
+ 692
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-22｜W07｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8138b3b4d7b521d21cc0-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270123T123000Z
+DTEND:20270123T134000Z
+SUMMARY:🏋️ 2027-01-23｜W07｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-23-W07-D-4142827093cb81
+ 38b3b4d7b521d21cc0
+URL:https://app.notion.com/p/2027-01-23-W07-D-4142827093cb8138b3b4d7b521d
+ 21cc0
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-23｜W07｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb816288f7d5c934d318bd-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270124T123000Z
+DTEND:20270124T130000Z
+SUMMARY:🏋️ 2027-01-24｜W07｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-24-W07-4142827093cb8162
+ 88f7d5c934d318bd
+URL:https://app.notion.com/p/2027-01-24-W07-4142827093cb816288f7d5c934d31
+ 8bd
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-24｜W07｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81fd86c4eadb051c0348-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270125T123000Z
+DTEND:20270125T134000Z
+SUMMARY:🏋️ 2027-01-25｜W08｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-01-25-W08-A-4142827093cb81fd8
+ 6c4eadb051c0348
+URL:https://app.notion.com/p/2027-01-25-W08-A-4142827093cb81fd86c4eadb051
+ c0348
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-25｜W08｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81ceb21fcc6486ce485c-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270126T123000Z
+DTEND:20270126T134000Z
+SUMMARY:🏋️ 2027-01-26｜W08｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-26-W08-B-4142827093cb81
+ ceb21fcc6486ce485c
+URL:https://app.notion.com/p/2027-01-26-W08-B-4142827093cb81ceb21fcc6486c
+ e485c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-26｜W08｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81d49fbcd0a2efcf4342-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270127T123000Z
+DTEND:20270127T130000Z
+SUMMARY:🏋️ 2027-01-27｜W08｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-27-W08-4142827093cb81d4
+ 9fbcd0a2efcf4342
+URL:https://app.notion.com/p/2027-01-27-W08-4142827093cb81d49fbcd0a2efcf4
+ 342
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-27｜W08｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb812abb2be3dff2f7a482-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270128T123000Z
+DTEND:20270128T134000Z
+SUMMARY:🏋️ 2027-01-28｜W08｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-28-W08-C-4142827093cb81
+ 2abb2be3dff2f7a482
+URL:https://app.notion.com/p/2027-01-28-W08-C-4142827093cb812abb2be3dff2f
+ 7a482
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-28｜W08｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb814fbb82f7d60f16fd86-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270129T123000Z
+DTEND:20270129T130000Z
+SUMMARY:🏋️ 2027-01-29｜W08｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-29-W08-4142827093cb814f
+ bb82f7d60f16fd86
+URL:https://app.notion.com/p/2027-01-29-W08-4142827093cb814fbb82f7d60f16f
+ d86
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-29｜W08｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8158ae6ac4c4b5535978-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270130T123000Z
+DTEND:20270130T134000Z
+SUMMARY:🏋️ 2027-01-30｜W08｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-30-W08-D-4142827093cb81
+ 58ae6ac4c4b5535978
+URL:https://app.notion.com/p/2027-01-30-W08-D-4142827093cb8158ae6ac4c4b55
+ 35978
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-30｜W08｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81be959ed6c407d17542-fitness-workout
+DTSTAMP:20261129T163900Z
+DTSTART:20270131T123000Z
+DTEND:20270131T130000Z
+SUMMARY:🏋️ 2027-01-31｜W08｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-01-31-W08-4142827093cb81be
+ 959ed6c407d17542
+URL:https://app.notion.com/p/2027-01-31-W08-4142827093cb81be959ed6c407d17
+ 542
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-01-31｜W08｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb816282a5cd5f569c4a8e-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270201T123000Z
+DTEND:20270201T134000Z
+SUMMARY:🏋️ 2027-02-01｜W09｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-02-01-W09-A-4142827093cb81628
+ 2a5cd5f569c4a8e
+URL:https://app.notion.com/p/2027-02-01-W09-A-4142827093cb816282a5cd5f569
+ c4a8e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-01｜W09｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81948b46c311da788c93-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270202T123000Z
+DTEND:20270202T134000Z
+SUMMARY:🏋️ 2027-02-02｜W09｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-02-W09-B-4142827093cb81
+ 948b46c311da788c93
+URL:https://app.notion.com/p/2027-02-02-W09-B-4142827093cb81948b46c311da7
+ 88c93
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-02｜W09｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8157b5def075cccb4997-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270203T123000Z
+DTEND:20270203T130000Z
+SUMMARY:🏋️ 2027-02-03｜W09｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-03-W09-4142827093cb8157
+ b5def075cccb4997
+URL:https://app.notion.com/p/2027-02-03-W09-4142827093cb8157b5def075cccb4
+ 997
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-03｜W09｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81fd98bafcfc9c02c6e2-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270204T123000Z
+DTEND:20270204T134000Z
+SUMMARY:🏋️ 2027-02-04｜W09｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-04-W09-C-4142827093cb81
+ fd98bafcfc9c02c6e2
+URL:https://app.notion.com/p/2027-02-04-W09-C-4142827093cb81fd98bafcfc9c0
+ 2c6e2
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-04｜W09｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8119aa88cc2c9e20cb64-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270205T123000Z
+DTEND:20270205T130000Z
+SUMMARY:🏋️ 2027-02-05｜W09｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-05-W09-4142827093cb8119
+ aa88cc2c9e20cb64
+URL:https://app.notion.com/p/2027-02-05-W09-4142827093cb8119aa88cc2c9e20c
+ b64
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-05｜W09｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81389305c33d2652fd40-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270206T123000Z
+DTEND:20270206T134000Z
+SUMMARY:🏋️ 2027-02-06｜W09｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-06-W09-D-4142827093cb81
+ 389305c33d2652fd40
+URL:https://app.notion.com/p/2027-02-06-W09-D-4142827093cb81389305c33d265
+ 2fd40
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-06｜W09｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81039f6deb9444552043-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270207T123000Z
+DTEND:20270207T130000Z
+SUMMARY:🏋️ 2027-02-07｜W09｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-07-W09-4142827093cb8103
+ 9f6deb9444552043
+URL:https://app.notion.com/p/2027-02-07-W09-4142827093cb81039f6deb9444552
+ 043
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-07｜W09｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8188a575c08f138bc946-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270208T123000Z
+DTEND:20270208T134000Z
+SUMMARY:🏋️ 2027-02-08｜W10｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-02-08-W10-A-4142827093cb8188a
+ 575c08f138bc946
+URL:https://app.notion.com/p/2027-02-08-W10-A-4142827093cb8188a575c08f138
+ bc946
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-08｜W10｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8175a589d203a79783f1-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270209T123000Z
+DTEND:20270209T134000Z
+SUMMARY:🏋️ 2027-02-09｜W10｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-09-W10-B-4142827093cb81
+ 75a589d203a79783f1
+URL:https://app.notion.com/p/2027-02-09-W10-B-4142827093cb8175a589d203a79
+ 783f1
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-09｜W10｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb819293cdf1877202d838-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270210T123000Z
+DTEND:20270210T130000Z
+SUMMARY:🏋️ 2027-02-10｜W10｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-10-W10-4142827093cb8192
+ 93cdf1877202d838
+URL:https://app.notion.com/p/2027-02-10-W10-4142827093cb819293cdf1877202d
+ 838
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-10｜W10｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81fd8ee4f6da22d489ff-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270211T123000Z
+DTEND:20270211T134000Z
+SUMMARY:🏋️ 2027-02-11｜W10｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-11-W10-C-4142827093cb81
+ fd8ee4f6da22d489ff
+URL:https://app.notion.com/p/2027-02-11-W10-C-4142827093cb81fd8ee4f6da22d
+ 489ff
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-11｜W10｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8102b334d0d1736c37fa-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270212T123000Z
+DTEND:20270212T130000Z
+SUMMARY:🏋️ 2027-02-12｜W10｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-12-W10-4142827093cb8102
+ b334d0d1736c37fa
+URL:https://app.notion.com/p/2027-02-12-W10-4142827093cb8102b334d0d1736c3
+ 7fa
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-12｜W10｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81a9a402c24324666484-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270213T123000Z
+DTEND:20270213T134000Z
+SUMMARY:🏋️ 2027-02-13｜W10｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-13-W10-D-4142827093cb81
+ a9a402c24324666484
+URL:https://app.notion.com/p/2027-02-13-W10-D-4142827093cb81a9a402c243246
+ 66484
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-13｜W10｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8142898df1b0be098b60-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270214T123000Z
+DTEND:20270214T130000Z
+SUMMARY:🏋️ 2027-02-14｜W10｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-14-W10-4142827093cb8142
+ 898df1b0be098b60
+URL:https://app.notion.com/p/2027-02-14-W10-4142827093cb8142898df1b0be098
+ b60
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-14｜W10｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81eab240dca59970fdac-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270215T123000Z
+DTEND:20270215T134000Z
+SUMMARY:🏋️ 2027-02-15｜W11｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-02-15-W11-A-4142827093cb81eab
+ 240dca59970fdac
+URL:https://app.notion.com/p/2027-02-15-W11-A-4142827093cb81eab240dca5997
+ 0fdac
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-15｜W11｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb815fa856d2c8bad24d1e-fitness-workout
+DTSTAMP:20261129T163800Z
+DTSTART:20270216T123000Z
+DTEND:20270216T134000Z
+SUMMARY:🏋️ 2027-02-16｜W11｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-16-W11-B-4142827093cb81
+ 5fa856d2c8bad24d1e
+URL:https://app.notion.com/p/2027-02-16-W11-B-4142827093cb815fa856d2c8bad
+ 24d1e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-16｜W11｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81b0bec8d9d71e591b1b-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270217T123000Z
+DTEND:20270217T130000Z
+SUMMARY:🏋️ 2027-02-17｜W11｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-17-W11-4142827093cb81b0
+ bec8d9d71e591b1b
+URL:https://app.notion.com/p/2027-02-17-W11-4142827093cb81b0bec8d9d71e591
+ b1b
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-17｜W11｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb811f8720e59a505414ee-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270218T123000Z
+DTEND:20270218T134000Z
+SUMMARY:🏋️ 2027-02-18｜W11｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-18-W11-C-4142827093cb81
+ 1f8720e59a505414ee
+URL:https://app.notion.com/p/2027-02-18-W11-C-4142827093cb811f8720e59a505
+ 414ee
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-18｜W11｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81598a18c116e56054e2-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270219T123000Z
+DTEND:20270219T130000Z
+SUMMARY:🏋️ 2027-02-19｜W11｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-19-W11-4142827093cb8159
+ 8a18c116e56054e2
+URL:https://app.notion.com/p/2027-02-19-W11-4142827093cb81598a18c116e5605
+ 4e2
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-19｜W11｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81da8da6f6ed0f2c38ac-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270220T123000Z
+DTEND:20270220T134000Z
+SUMMARY:🏋️ 2027-02-20｜W11｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-20-W11-D-4142827093cb81
+ da8da6f6ed0f2c38ac
+URL:https://app.notion.com/p/2027-02-20-W11-D-4142827093cb81da8da6f6ed0f2
+ c38ac
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-20｜W11｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81f5972ec81cc83fa78c-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270221T123000Z
+DTEND:20270221T130000Z
+SUMMARY:🏋️ 2027-02-21｜W11｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-21-W11-4142827093cb81f5
+ 972ec81cc83fa78c
+URL:https://app.notion.com/p/2027-02-21-W11-4142827093cb81f5972ec81cc83fa
+ 78c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-21｜W11｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81cfabbddbe96a70ff92-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270222T123000Z
+DTEND:20270222T134000Z
+SUMMARY:🏋️ 2027-02-22｜W12｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-02-22-W12-A-4142827093cb81cfa
+ bbddbe96a70ff92
+URL:https://app.notion.com/p/2027-02-22-W12-A-4142827093cb81cfabbddbe96a7
+ 0ff92
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-22｜W12｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb818891f2d5fc6d88ae43-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270223T123000Z
+DTEND:20270223T134000Z
+SUMMARY:🏋️ 2027-02-23｜W12｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-23-W12-B-4142827093cb81
+ 8891f2d5fc6d88ae43
+URL:https://app.notion.com/p/2027-02-23-W12-B-4142827093cb818891f2d5fc6d8
+ 8ae43
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-23｜W12｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81da91d0d23ec3e453ec-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270224T123000Z
+DTEND:20270224T130000Z
+SUMMARY:🏋️ 2027-02-24｜W12｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-24-W12-4142827093cb81da
+ 91d0d23ec3e453ec
+URL:https://app.notion.com/p/2027-02-24-W12-4142827093cb81da91d0d23ec3e45
+ 3ec
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-24｜W12｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb811dbde8e9f9ee7ca661-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270225T123000Z
+DTEND:20270225T134000Z
+SUMMARY:🏋️ 2027-02-25｜W12｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-25-W12-C-4142827093cb81
+ 1dbde8e9f9ee7ca661
+URL:https://app.notion.com/p/2027-02-25-W12-C-4142827093cb811dbde8e9f9ee7
+ ca661
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-25｜W12｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81248a95cdf5225814f5-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270226T123000Z
+DTEND:20270226T130000Z
+SUMMARY:🏋️ 2027-02-26｜W12｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-26-W12-4142827093cb8124
+ 8a95cdf5225814f5
+URL:https://app.notion.com/p/2027-02-26-W12-4142827093cb81248a95cdf522581
+ 4f5
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-26｜W12｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8193bd7cf3e8686ad0b0-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270227T123000Z
+DTEND:20270227T134000Z
+SUMMARY:🏋️ 2027-02-27｜W12｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-27-W12-D-4142827093cb81
+ 93bd7cf3e8686ad0b0
+URL:https://app.notion.com/p/2027-02-27-W12-D-4142827093cb8193bd7cf3e8686
+ ad0b0
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-27｜W12｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8176b4e5fa63a306390c-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270228T123000Z
+DTEND:20270228T130000Z
+SUMMARY:🏋️ 2027-02-28｜W12｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-02-28-W12-4142827093cb8176
+ b4e5fa63a306390c
+URL:https://app.notion.com/p/2027-02-28-W12-4142827093cb8176b4e5fa63a3063
+ 90c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-02-28｜W12｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb817699c8c139a5511576-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270301T123000Z
+DTEND:20270301T134000Z
+SUMMARY:🏋️ 2027-03-01｜W13｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-03-01-W13-A-4142827093cb81769
+ 9c8c139a5511576
+URL:https://app.notion.com/p/2027-03-01-W13-A-4142827093cb817699c8c139a55
+ 11576
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-01｜W13｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81f2acd3e080232565db-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270302T123000Z
+DTEND:20270302T134000Z
+SUMMARY:🏋️ 2027-03-02｜W13｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-02-W13-B-4142827093cb81
+ f2acd3e080232565db
+URL:https://app.notion.com/p/2027-03-02-W13-B-4142827093cb81f2acd3e080232
+ 565db
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-02｜W13｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81e6b9d5fd078e3f6e46-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270303T123000Z
+DTEND:20270303T130000Z
+SUMMARY:🏋️ 2027-03-03｜W13｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-03-W13-4142827093cb81e6
+ b9d5fd078e3f6e46
+URL:https://app.notion.com/p/2027-03-03-W13-4142827093cb81e6b9d5fd078e3f6
+ e46
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-03｜W13｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81998856cb366e8cc845-fitness-workout
+DTSTAMP:20261129T163700Z
+DTSTART:20270304T123000Z
+DTEND:20270304T134000Z
+SUMMARY:🏋️ 2027-03-04｜W13｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-04-W13-C-4142827093cb81
+ 998856cb366e8cc845
+URL:https://app.notion.com/p/2027-03-04-W13-C-4142827093cb81998856cb366e8
+ cc845
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-04｜W13｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8181b4f2d5c5214eb61c-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270305T123000Z
+DTEND:20270305T130000Z
+SUMMARY:🏋️ 2027-03-05｜W13｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-05-W13-4142827093cb8181
+ b4f2d5c5214eb61c
+URL:https://app.notion.com/p/2027-03-05-W13-4142827093cb8181b4f2d5c5214eb
+ 61c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-05｜W13｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8124a0e0e45371312778-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270306T123000Z
+DTEND:20270306T134000Z
+SUMMARY:🏋️ 2027-03-06｜W13｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-06-W13-D-4142827093cb81
+ 24a0e0e45371312778
+URL:https://app.notion.com/p/2027-03-06-W13-D-4142827093cb8124a0e0e453713
+ 12778
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-06｜W13｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8164a69dfc4e99a5c4b7-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270307T123000Z
+DTEND:20270307T130000Z
+SUMMARY:🏋️ 2027-03-07｜W13｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-07-W13-4142827093cb8164
+ a69dfc4e99a5c4b7
+URL:https://app.notion.com/p/2027-03-07-W13-4142827093cb8164a69dfc4e99a5c
+ 4b7
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-07｜W13｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8160bea5e2577fde266e-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270308T123000Z
+DTEND:20270308T134000Z
+SUMMARY:🏋️ 2027-03-08｜W14｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-03-08-W14-A-4142827093cb8160b
+ ea5e2577fde266e
+URL:https://app.notion.com/p/2027-03-08-W14-A-4142827093cb8160bea5e2577fd
+ e266e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-08｜W14｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb817ea374fb084398006a-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270309T123000Z
+DTEND:20270309T134000Z
+SUMMARY:🏋️ 2027-03-09｜W14｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-09-W14-B-4142827093cb81
+ 7ea374fb084398006a
+URL:https://app.notion.com/p/2027-03-09-W14-B-4142827093cb817ea374fb08439
+ 8006a
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-09｜W14｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8109842dfe337c718b73-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270310T123000Z
+DTEND:20270310T130000Z
+SUMMARY:🏋️ 2027-03-10｜W14｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-10-W14-4142827093cb8109
+ 842dfe337c718b73
+URL:https://app.notion.com/p/2027-03-10-W14-4142827093cb8109842dfe337c718
+ b73
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-10｜W14｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81f9a353c337d80ab630-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270311T123000Z
+DTEND:20270311T134000Z
+SUMMARY:🏋️ 2027-03-11｜W14｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-11-W14-C-4142827093cb81
+ f9a353c337d80ab630
+URL:https://app.notion.com/p/2027-03-11-W14-C-4142827093cb81f9a353c337d80
+ ab630
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-11｜W14｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8118a090f7e6a1ee37e5-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270312T123000Z
+DTEND:20270312T130000Z
+SUMMARY:🏋️ 2027-03-12｜W14｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-12-W14-4142827093cb8118
+ a090f7e6a1ee37e5
+URL:https://app.notion.com/p/2027-03-12-W14-4142827093cb8118a090f7e6a1ee3
+ 7e5
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-12｜W14｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb812f9850e289bbc57e76-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270313T123000Z
+DTEND:20270313T134000Z
+SUMMARY:🏋️ 2027-03-13｜W14｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-13-W14-D-4142827093cb81
+ 2f9850e289bbc57e76
+URL:https://app.notion.com/p/2027-03-13-W14-D-4142827093cb812f9850e289bbc
+ 57e76
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-13｜W14｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81959766f28ed0c48c41-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270314T123000Z
+DTEND:20270314T130000Z
+SUMMARY:🏋️ 2027-03-14｜W14｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-14-W14-4142827093cb8195
+ 9766f28ed0c48c41
+URL:https://app.notion.com/p/2027-03-14-W14-4142827093cb81959766f28ed0c48
+ c41
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-14｜W14｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8193aadcf71b65128e5c-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270315T123000Z
+DTEND:20270315T134000Z
+SUMMARY:🏋️ 2027-03-15｜W15｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-03-15-W15-A-4142827093cb8193a
+ adcf71b65128e5c
+URL:https://app.notion.com/p/2027-03-15-W15-A-4142827093cb8193aadcf71b651
+ 28e5c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-15｜W15｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81fb83d2d3e57e72cc10-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270316T123000Z
+DTEND:20270316T134000Z
+SUMMARY:🏋️ 2027-03-16｜W15｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-16-W15-B-4142827093cb81
+ fb83d2d3e57e72cc10
+URL:https://app.notion.com/p/2027-03-16-W15-B-4142827093cb81fb83d2d3e57e7
+ 2cc10
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-16｜W15｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb811e8f89cf432b0a4807-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270317T123000Z
+DTEND:20270317T130000Z
+SUMMARY:🏋️ 2027-03-17｜W15｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-17-W15-4142827093cb811e
+ 8f89cf432b0a4807
+URL:https://app.notion.com/p/2027-03-17-W15-4142827093cb811e8f89cf432b0a4
+ 807
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-17｜W15｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb811482ebf2ae182c417f-fitness-workout
+DTSTAMP:20261129T163600Z
+DTSTART:20270318T123000Z
+DTEND:20270318T134000Z
+SUMMARY:🏋️ 2027-03-18｜W15｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-18-W15-C-4142827093cb81
+ 1482ebf2ae182c417f
+URL:https://app.notion.com/p/2027-03-18-W15-C-4142827093cb811482ebf2ae182
+ c417f
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-18｜W15｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81e18f43c74ecdc48c2a-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270319T123000Z
+DTEND:20270319T130000Z
+SUMMARY:🏋️ 2027-03-19｜W15｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-19-W15-4142827093cb81e1
+ 8f43c74ecdc48c2a
+URL:https://app.notion.com/p/2027-03-19-W15-4142827093cb81e18f43c74ecdc48
+ c2a
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-19｜W15｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81d68656dbcff6f06f0c-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270320T123000Z
+DTEND:20270320T134000Z
+SUMMARY:🏋️ 2027-03-20｜W15｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-20-W15-D-4142827093cb81
+ d68656dbcff6f06f0c
+URL:https://app.notion.com/p/2027-03-20-W15-D-4142827093cb81d68656dbcff6f
+ 06f0c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-20｜W15｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81b6a363f421452f75b2-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270321T123000Z
+DTEND:20270321T130000Z
+SUMMARY:🏋️ 2027-03-21｜W15｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-21-W15-4142827093cb81b6
+ a363f421452f75b2
+URL:https://app.notion.com/p/2027-03-21-W15-4142827093cb81b6a363f421452f7
+ 5b2
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-21｜W15｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb814d91c3f1515955a0b0-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270322T123000Z
+DTEND:20270322T134000Z
+SUMMARY:🏋️ 2027-03-22｜W16｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-03-22-W16-A-4142827093cb814d9
+ 1c3f1515955a0b0
+URL:https://app.notion.com/p/2027-03-22-W16-A-4142827093cb814d91c3f151595
+ 5a0b0
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-22｜W16｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8123b5c7fef04046393e-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270323T123000Z
+DTEND:20270323T134000Z
+SUMMARY:🏋️ 2027-03-23｜W16｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-23-W16-B-4142827093cb81
+ 23b5c7fef04046393e
+URL:https://app.notion.com/p/2027-03-23-W16-B-4142827093cb8123b5c7fef0404
+ 6393e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-23｜W16｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81249bf4c4c267e5664f-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270324T123000Z
+DTEND:20270324T130000Z
+SUMMARY:🏋️ 2027-03-24｜W16｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-24-W16-4142827093cb8124
+ 9bf4c4c267e5664f
+URL:https://app.notion.com/p/2027-03-24-W16-4142827093cb81249bf4c4c267e56
+ 64f
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-24｜W16｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81c686c2d043480da3d9-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270325T123000Z
+DTEND:20270325T134000Z
+SUMMARY:🏋️ 2027-03-25｜W16｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-25-W16-C-4142827093cb81
+ c686c2d043480da3d9
+URL:https://app.notion.com/p/2027-03-25-W16-C-4142827093cb81c686c2d043480
+ da3d9
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-25｜W16｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81d38bfffa8acd72c9b5-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270326T123000Z
+DTEND:20270326T130000Z
+SUMMARY:🏋️ 2027-03-26｜W16｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-26-W16-4142827093cb81d3
+ 8bfffa8acd72c9b5
+URL:https://app.notion.com/p/2027-03-26-W16-4142827093cb81d38bfffa8acd72c
+ 9b5
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-26｜W16｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb811aacf2d9639c157140-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270327T123000Z
+DTEND:20270327T134000Z
+SUMMARY:🏋️ 2027-03-27｜W16｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-27-W16-D-4142827093cb81
+ 1aacf2d9639c157140
+URL:https://app.notion.com/p/2027-03-27-W16-D-4142827093cb811aacf2d9639c1
+ 57140
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-27｜W16｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81589da8cc46ddce0ad9-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270328T123000Z
+DTEND:20270328T130000Z
+SUMMARY:🏋️ 2027-03-28｜W16｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-28-W16-4142827093cb8158
+ 9da8cc46ddce0ad9
+URL:https://app.notion.com/p/2027-03-28-W16-4142827093cb81589da8cc46ddce0
+ ad9
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-28｜W16｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813d8187cda6665c544d-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270329T123000Z
+DTEND:20270329T134000Z
+SUMMARY:🏋️ 2027-03-29｜W17｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-03-29-W17-A-4142827093cb813d8
+ 187cda6665c544d
+URL:https://app.notion.com/p/2027-03-29-W17-A-4142827093cb813d8187cda6665
+ c544d
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-29｜W17｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb818c851eed4fb4f25f79-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270330T123000Z
+DTEND:20270330T134000Z
+SUMMARY:🏋️ 2027-03-30｜W17｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-30-W17-B-4142827093cb81
+ 8c851eed4fb4f25f79
+URL:https://app.notion.com/p/2027-03-30-W17-B-4142827093cb818c851eed4fb4f
+ 25f79
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-30｜W17｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81bb8f1fdfc37834d46f-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270331T123000Z
+DTEND:20270331T130000Z
+SUMMARY:🏋️ 2027-03-31｜W17｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-03-31-W17-4142827093cb81bb
+ 8f1fdfc37834d46f
+URL:https://app.notion.com/p/2027-03-31-W17-4142827093cb81bb8f1fdfc37834d
+ 46f
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-03-31｜W17｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81d38c16c5852373ab6e-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270401T123000Z
+DTEND:20270401T134000Z
+SUMMARY:🏋️ 2027-04-01｜W17｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-01-W17-C-4142827093cb81
+ d38c16c5852373ab6e
+URL:https://app.notion.com/p/2027-04-01-W17-C-4142827093cb81d38c16c585237
+ 3ab6e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-01｜W17｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb816f9ad8dbd7e3f22874-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270402T123000Z
+DTEND:20270402T130000Z
+SUMMARY:🏋️ 2027-04-02｜W17｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-02-W17-4142827093cb816f
+ 9ad8dbd7e3f22874
+URL:https://app.notion.com/p/2027-04-02-W17-4142827093cb816f9ad8dbd7e3f22
+ 874
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-02｜W17｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81fcb6ffe67792d5674d-fitness-workout
+DTSTAMP:20261129T163500Z
+DTSTART:20270403T123000Z
+DTEND:20270403T134000Z
+SUMMARY:🏋️ 2027-04-03｜W17｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-03-W17-D-4142827093cb81
+ fcb6ffe67792d5674d
+URL:https://app.notion.com/p/2027-04-03-W17-D-4142827093cb81fcb6ffe67792d
+ 5674d
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-03｜W17｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81c18aefdd94273ef4f0-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270404T123000Z
+DTEND:20270404T130000Z
+SUMMARY:🏋️ 2027-04-04｜W17｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-04-W17-4142827093cb81c1
+ 8aefdd94273ef4f0
+URL:https://app.notion.com/p/2027-04-04-W17-4142827093cb81c18aefdd94273ef
+ 4f0
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-04｜W17｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81d9a379f123d8521641-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270405T123000Z
+DTEND:20270405T134000Z
+SUMMARY:🏋️ 2027-04-05｜W18｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-04-05-W18-A-4142827093cb81d9a
+ 379f123d8521641
+URL:https://app.notion.com/p/2027-04-05-W18-A-4142827093cb81d9a379f123d85
+ 21641
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-05｜W18｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81379c57dcb9a5a8d7c8-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270406T123000Z
+DTEND:20270406T134000Z
+SUMMARY:🏋️ 2027-04-06｜W18｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-06-W18-B-4142827093cb81
+ 379c57dcb9a5a8d7c8
+URL:https://app.notion.com/p/2027-04-06-W18-B-4142827093cb81379c57dcb9a5a
+ 8d7c8
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-06｜W18｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81dd8d2cd793a647d26b-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270407T123000Z
+DTEND:20270407T130000Z
+SUMMARY:🏋️ 2027-04-07｜W18｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-07-W18-4142827093cb81dd
+ 8d2cd793a647d26b
+URL:https://app.notion.com/p/2027-04-07-W18-4142827093cb81dd8d2cd793a647d
+ 26b
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-07｜W18｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8123af48f82edc52029e-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270408T123000Z
+DTEND:20270408T134000Z
+SUMMARY:🏋️ 2027-04-08｜W18｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-08-W18-C-4142827093cb81
+ 23af48f82edc52029e
+URL:https://app.notion.com/p/2027-04-08-W18-C-4142827093cb8123af48f82edc5
+ 2029e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-08｜W18｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81a28c43cd4110c6aa04-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270409T123000Z
+DTEND:20270409T130000Z
+SUMMARY:🏋️ 2027-04-09｜W18｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-09-W18-4142827093cb81a2
+ 8c43cd4110c6aa04
+URL:https://app.notion.com/p/2027-04-09-W18-4142827093cb81a28c43cd4110c6a
+ a04
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-09｜W18｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81b48673d982dd04bd28-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270410T123000Z
+DTEND:20270410T134000Z
+SUMMARY:🏋️ 2027-04-10｜W18｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-10-W18-D-4142827093cb81
+ b48673d982dd04bd28
+URL:https://app.notion.com/p/2027-04-10-W18-D-4142827093cb81b48673d982dd0
+ 4bd28
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-10｜W18｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81f38a52ee534e3568af-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270411T123000Z
+DTEND:20270411T130000Z
+SUMMARY:🏋️ 2027-04-11｜W18｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-11-W18-4142827093cb81f3
+ 8a52ee534e3568af
+URL:https://app.notion.com/p/2027-04-11-W18-4142827093cb81f38a52ee534e356
+ 8af
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-11｜W18｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb812c995af48f84447668-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270412T123000Z
+DTEND:20270412T134000Z
+SUMMARY:🏋️ 2027-04-12｜W19｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-04-12-W19-A-4142827093cb812c9
+ 95af48f84447668
+URL:https://app.notion.com/p/2027-04-12-W19-A-4142827093cb812c995af48f844
+ 47668
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-12｜W19｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8196a14ee364cdf298b0-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270413T123000Z
+DTEND:20270413T134000Z
+SUMMARY:🏋️ 2027-04-13｜W19｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-13-W19-B-4142827093cb81
+ 96a14ee364cdf298b0
+URL:https://app.notion.com/p/2027-04-13-W19-B-4142827093cb8196a14ee364cdf
+ 298b0
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-13｜W19｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813eb217c81dac4dc2de-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270414T123000Z
+DTEND:20270414T130000Z
+SUMMARY:🏋️ 2027-04-14｜W19｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-14-W19-4142827093cb813e
+ b217c81dac4dc2de
+URL:https://app.notion.com/p/2027-04-14-W19-4142827093cb813eb217c81dac4dc
+ 2de
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-14｜W19｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb812980e5d638341d5f9d-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270415T123000Z
+DTEND:20270415T134000Z
+SUMMARY:🏋️ 2027-04-15｜W19｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-15-W19-C-4142827093cb81
+ 2980e5d638341d5f9d
+URL:https://app.notion.com/p/2027-04-15-W19-C-4142827093cb812980e5d638341
+ d5f9d
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-15｜W19｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb810b8a50f317897c2a0e-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270416T123000Z
+DTEND:20270416T130000Z
+SUMMARY:🏋️ 2027-04-16｜W19｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-16-W19-4142827093cb810b
+ 8a50f317897c2a0e
+URL:https://app.notion.com/p/2027-04-16-W19-4142827093cb810b8a50f317897c2
+ a0e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-16｜W19｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb817ab673c0b8f010780a-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270417T123000Z
+DTEND:20270417T134000Z
+SUMMARY:🏋️ 2027-04-17｜W19｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-17-W19-D-4142827093cb81
+ 7ab673c0b8f010780a
+URL:https://app.notion.com/p/2027-04-17-W19-D-4142827093cb817ab673c0b8f01
+ 0780a
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-17｜W19｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81529f13dbcc5c7c06cb-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270418T123000Z
+DTEND:20270418T130000Z
+SUMMARY:🏋️ 2027-04-18｜W19｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-18-W19-4142827093cb8152
+ 9f13dbcc5c7c06cb
+URL:https://app.notion.com/p/2027-04-18-W19-4142827093cb81529f13dbcc5c7c0
+ 6cb
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-18｜W19｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81c691dbee9a7a54748e-fitness-workout
+DTSTAMP:20261129T163400Z
+DTSTART:20270419T123000Z
+DTEND:20270419T134000Z
+SUMMARY:🏋️ 2027-04-19｜W20｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-04-19-W20-A-4142827093cb81c69
+ 1dbee9a7a54748e
+URL:https://app.notion.com/p/2027-04-19-W20-A-4142827093cb81c691dbee9a7a5
+ 4748e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-19｜W20｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb817cb58ddfd1de9b363e-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270420T123000Z
+DTEND:20270420T134000Z
+SUMMARY:🏋️ 2027-04-20｜W20｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-20-W20-B-4142827093cb81
+ 7cb58ddfd1de9b363e
+URL:https://app.notion.com/p/2027-04-20-W20-B-4142827093cb817cb58ddfd1de9
+ b363e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-20｜W20｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81f8bc75c8fe7c01b544-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270421T123000Z
+DTEND:20270421T130000Z
+SUMMARY:🏋️ 2027-04-21｜W20｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-21-W20-4142827093cb81f8
+ bc75c8fe7c01b544
+URL:https://app.notion.com/p/2027-04-21-W20-4142827093cb81f8bc75c8fe7c01b
+ 544
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-21｜W20｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81ffac2ac6f6eb3d4c49-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270422T123000Z
+DTEND:20270422T134000Z
+SUMMARY:🏋️ 2027-04-22｜W20｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-22-W20-C-4142827093cb81
+ ffac2ac6f6eb3d4c49
+URL:https://app.notion.com/p/2027-04-22-W20-C-4142827093cb81ffac2ac6f6eb3
+ d4c49
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-22｜W20｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81719115e9e8c68677ca-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270423T123000Z
+DTEND:20270423T130000Z
+SUMMARY:🏋️ 2027-04-23｜W20｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-23-W20-4142827093cb8171
+ 9115e9e8c68677ca
+URL:https://app.notion.com/p/2027-04-23-W20-4142827093cb81719115e9e8c6867
+ 7ca
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-23｜W20｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8187b851cea9a1acdb71-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270424T123000Z
+DTEND:20270424T134000Z
+SUMMARY:🏋️ 2027-04-24｜W20｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-24-W20-D-4142827093cb81
+ 87b851cea9a1acdb71
+URL:https://app.notion.com/p/2027-04-24-W20-D-4142827093cb8187b851cea9a1a
+ cdb71
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-24｜W20｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb818f929ef07ad9821d1c-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270425T123000Z
+DTEND:20270425T130000Z
+SUMMARY:🏋️ 2027-04-25｜W20｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-25-W20-4142827093cb818f
+ 929ef07ad9821d1c
+URL:https://app.notion.com/p/2027-04-25-W20-4142827093cb818f929ef07ad9821
+ d1c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-25｜W20｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81f99ea5ea633e54647a-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270426T123000Z
+DTEND:20270426T134000Z
+SUMMARY:🏋️ 2027-04-26｜W21｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-04-26-W21-A-4142827093cb81f99
+ ea5ea633e54647a
+URL:https://app.notion.com/p/2027-04-26-W21-A-4142827093cb81f99ea5ea633e5
+ 4647a
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-26｜W21｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb819091dee2a19f87c643-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270427T123000Z
+DTEND:20270427T134000Z
+SUMMARY:🏋️ 2027-04-27｜W21｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-27-W21-B-4142827093cb81
+ 9091dee2a19f87c643
+URL:https://app.notion.com/p/2027-04-27-W21-B-4142827093cb819091dee2a19f8
+ 7c643
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-27｜W21｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb819b9ee3fe76fb7b2594-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270428T123000Z
+DTEND:20270428T130000Z
+SUMMARY:🏋️ 2027-04-28｜W21｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-28-W21-4142827093cb819b
+ 9ee3fe76fb7b2594
+URL:https://app.notion.com/p/2027-04-28-W21-4142827093cb819b9ee3fe76fb7b2
+ 594
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-28｜W21｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb815fafbcf40ba2d688b7-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270429T123000Z
+DTEND:20270429T134000Z
+SUMMARY:🏋️ 2027-04-29｜W21｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-29-W21-C-4142827093cb81
+ 5fafbcf40ba2d688b7
+URL:https://app.notion.com/p/2027-04-29-W21-C-4142827093cb815fafbcf40ba2d
+ 688b7
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-29｜W21｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81a5957ce51350dc5349-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270430T123000Z
+DTEND:20270430T130000Z
+SUMMARY:🏋️ 2027-04-30｜W21｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-04-30-W21-4142827093cb81a5
+ 957ce51350dc5349
+URL:https://app.notion.com/p/2027-04-30-W21-4142827093cb81a5957ce51350dc5
+ 349
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-04-30｜W21｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81bd9c31d68b0e26cb8e-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270501T123000Z
+DTEND:20270501T134000Z
+SUMMARY:🏋️ 2027-05-01｜W21｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-01-W21-D-4142827093cb81
+ bd9c31d68b0e26cb8e
+URL:https://app.notion.com/p/2027-05-01-W21-D-4142827093cb81bd9c31d68b0e2
+ 6cb8e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-01｜W21｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb810e8ec8c83a7d8b31c1-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270502T123000Z
+DTEND:20270502T130000Z
+SUMMARY:🏋️ 2027-05-02｜W21｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-02-W21-4142827093cb810e
+ 8ec8c83a7d8b31c1
+URL:https://app.notion.com/p/2027-05-02-W21-4142827093cb810e8ec8c83a7d8b3
+ 1c1
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-02｜W21｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81128459efbd21211894-fitness-workout
+DTSTAMP:20261129T163300Z
+DTSTART:20270503T123000Z
+DTEND:20270503T134000Z
+SUMMARY:🏋️ 2027-05-03｜W22｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-05-03-W22-A-4142827093cb81128
+ 459efbd21211894
+URL:https://app.notion.com/p/2027-05-03-W22-A-4142827093cb81128459efbd212
+ 11894
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-03｜W22｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81da9648cf64731a3769-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270504T123000Z
+DTEND:20270504T134000Z
+SUMMARY:🏋️ 2027-05-04｜W22｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-04-W22-B-4142827093cb81
+ da9648cf64731a3769
+URL:https://app.notion.com/p/2027-05-04-W22-B-4142827093cb81da9648cf64731
+ a3769
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-04｜W22｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8131ac78f06e3e4a12e6-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270505T123000Z
+DTEND:20270505T130000Z
+SUMMARY:🏋️ 2027-05-05｜W22｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-05-W22-4142827093cb8131
+ ac78f06e3e4a12e6
+URL:https://app.notion.com/p/2027-05-05-W22-4142827093cb8131ac78f06e3e4a1
+ 2e6
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-05｜W22｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81159a5ddb5ca7168f76-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270506T123000Z
+DTEND:20270506T134000Z
+SUMMARY:🏋️ 2027-05-06｜W22｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-06-W22-C-4142827093cb81
+ 159a5ddb5ca7168f76
+URL:https://app.notion.com/p/2027-05-06-W22-C-4142827093cb81159a5ddb5ca71
+ 68f76
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-06｜W22｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb816c8fb1e4b568fc7fde-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270507T123000Z
+DTEND:20270507T130000Z
+SUMMARY:🏋️ 2027-05-07｜W22｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-07-W22-4142827093cb816c
+ 8fb1e4b568fc7fde
+URL:https://app.notion.com/p/2027-05-07-W22-4142827093cb816c8fb1e4b568fc7
+ fde
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-07｜W22｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81c1a7e0e458d09112d4-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270508T123000Z
+DTEND:20270508T134000Z
+SUMMARY:🏋️ 2027-05-08｜W22｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-08-W22-D-4142827093cb81
+ c1a7e0e458d09112d4
+URL:https://app.notion.com/p/2027-05-08-W22-D-4142827093cb81c1a7e0e458d09
+ 112d4
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-08｜W22｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb819ca2dbebbe3e20f553-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270509T123000Z
+DTEND:20270509T130000Z
+SUMMARY:🏋️ 2027-05-09｜W22｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-09-W22-4142827093cb819c
+ a2dbebbe3e20f553
+URL:https://app.notion.com/p/2027-05-09-W22-4142827093cb819ca2dbebbe3e20f
+ 553
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-09｜W22｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813a8534fc5a7fc47fd1-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270510T123000Z
+DTEND:20270510T134000Z
+SUMMARY:🏋️ 2027-05-10｜W23｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-05-10-W23-A-4142827093cb813a8
+ 534fc5a7fc47fd1
+URL:https://app.notion.com/p/2027-05-10-W23-A-4142827093cb813a8534fc5a7fc
+ 47fd1
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-10｜W23｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813fa3e0f8f8b22f9e3e-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270511T123000Z
+DTEND:20270511T134000Z
+SUMMARY:🏋️ 2027-05-11｜W23｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-11-W23-B-4142827093cb81
+ 3fa3e0f8f8b22f9e3e
+URL:https://app.notion.com/p/2027-05-11-W23-B-4142827093cb813fa3e0f8f8b22
+ f9e3e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-11｜W23｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb814f922ec64e936f2fd4-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270512T123000Z
+DTEND:20270512T130000Z
+SUMMARY:🏋️ 2027-05-12｜W23｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-12-W23-4142827093cb814f
+ 922ec64e936f2fd4
+URL:https://app.notion.com/p/2027-05-12-W23-4142827093cb814f922ec64e936f2
+ fd4
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-12｜W23｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81d2b19be88eeca24c16-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270513T123000Z
+DTEND:20270513T134000Z
+SUMMARY:🏋️ 2027-05-13｜W23｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-13-W23-C-4142827093cb81
+ d2b19be88eeca24c16
+URL:https://app.notion.com/p/2027-05-13-W23-C-4142827093cb81d2b19be88eeca
+ 24c16
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-13｜W23｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81ed8a04e9543ae3211c-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270514T123000Z
+DTEND:20270514T130000Z
+SUMMARY:🏋️ 2027-05-14｜W23｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-14-W23-4142827093cb81ed
+ 8a04e9543ae3211c
+URL:https://app.notion.com/p/2027-05-14-W23-4142827093cb81ed8a04e9543ae32
+ 11c
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-14｜W23｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81a88ff1e607f6a0b76e-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270515T123000Z
+DTEND:20270515T134000Z
+SUMMARY:🏋️ 2027-05-15｜W23｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-15-W23-D-4142827093cb81
+ a88ff1e607f6a0b76e
+URL:https://app.notion.com/p/2027-05-15-W23-D-4142827093cb81a88ff1e607f6a
+ 0b76e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-15｜W23｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8157afc8f30ca00f0b12-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270516T123000Z
+DTEND:20270516T130000Z
+SUMMARY:🏋️ 2027-05-16｜W23｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-16-W23-4142827093cb8157
+ afc8f30ca00f0b12
+URL:https://app.notion.com/p/2027-05-16-W23-4142827093cb8157afc8f30ca00f0
+ b12
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-16｜W23｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813194b3dc9c98e82490-fitness-workout
+DTSTAMP:20261129T163200Z
+DTSTART:20270517T123000Z
+DTEND:20270517T134000Z
+SUMMARY:🏋️ 2027-05-17｜W24｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-05-17-W24-A-4142827093cb81319
+ 4b3dc9c98e82490
+URL:https://app.notion.com/p/2027-05-17-W24-A-4142827093cb813194b3dc9c98e
+ 82490
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-17｜W24｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81b5b652cd3ef5be67da-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270518T123000Z
+DTEND:20270518T134000Z
+SUMMARY:🏋️ 2027-05-18｜W24｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-18-W24-B-4142827093cb81
+ b5b652cd3ef5be67da
+URL:https://app.notion.com/p/2027-05-18-W24-B-4142827093cb81b5b652cd3ef5b
+ e67da
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-18｜W24｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81adaf98c7f0fde284db-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270519T123000Z
+DTEND:20270519T130000Z
+SUMMARY:🏋️ 2027-05-19｜W24｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-19-W24-4142827093cb81ad
+ af98c7f0fde284db
+URL:https://app.notion.com/p/2027-05-19-W24-4142827093cb81adaf98c7f0fde28
+ 4db
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-19｜W24｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81498175e3eadde355cb-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270520T123000Z
+DTEND:20270520T134000Z
+SUMMARY:🏋️ 2027-05-20｜W24｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-20-W24-C-4142827093cb81
+ 498175e3eadde355cb
+URL:https://app.notion.com/p/2027-05-20-W24-C-4142827093cb81498175e3eadde
+ 355cb
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-20｜W24｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81bba706c7b21c6afa94-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270521T123000Z
+DTEND:20270521T130000Z
+SUMMARY:🏋️ 2027-05-21｜W24｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-21-W24-4142827093cb81bb
+ a706c7b21c6afa94
+URL:https://app.notion.com/p/2027-05-21-W24-4142827093cb81bba706c7b21c6af
+ a94
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-21｜W24｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813ebd75e1e9a195d07f-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270522T123000Z
+DTEND:20270522T134000Z
+SUMMARY:🏋️ 2027-05-22｜W24｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-22-W24-D-4142827093cb81
+ 3ebd75e1e9a195d07f
+URL:https://app.notion.com/p/2027-05-22-W24-D-4142827093cb813ebd75e1e9a19
+ 5d07f
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-22｜W24｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81b7907ac8c817e5dae9-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270523T123000Z
+DTEND:20270523T130000Z
+SUMMARY:🏋️ 2027-05-23｜W24｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-23-W24-4142827093cb81b7
+ 907ac8c817e5dae9
+URL:https://app.notion.com/p/2027-05-23-W24-4142827093cb81b7907ac8c817e5d
+ ae9
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-23｜W24｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81d99130db39b333225d-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270524T123000Z
+DTEND:20270524T134000Z
+SUMMARY:🏋️ 2027-05-24｜W25｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-05-24-W25-A-4142827093cb81d99
+ 130db39b333225d
+URL:https://app.notion.com/p/2027-05-24-W25-A-4142827093cb81d99130db39b33
+ 3225d
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-24｜W25｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8126ad9bcb694525e1e8-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270525T123000Z
+DTEND:20270525T134000Z
+SUMMARY:🏋️ 2027-05-25｜W25｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-25-W25-B-4142827093cb81
+ 26ad9bcb694525e1e8
+URL:https://app.notion.com/p/2027-05-25-W25-B-4142827093cb8126ad9bcb69452
+ 5e1e8
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-25｜W25｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb812f9d64f018d6d32ccf-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270526T123000Z
+DTEND:20270526T130000Z
+SUMMARY:🏋️ 2027-05-26｜W25｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-26-W25-4142827093cb812f
+ 9d64f018d6d32ccf
+URL:https://app.notion.com/p/2027-05-26-W25-4142827093cb812f9d64f018d6d32
+ ccf
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-26｜W25｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81299cd3d5c0e559a199-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270527T123000Z
+DTEND:20270527T134000Z
+SUMMARY:🏋️ 2027-05-27｜W25｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-27-W25-C-4142827093cb81
+ 299cd3d5c0e559a199
+URL:https://app.notion.com/p/2027-05-27-W25-C-4142827093cb81299cd3d5c0e55
+ 9a199
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-27｜W25｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb818b8612cfc0220b722a-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270528T123000Z
+DTEND:20270528T130000Z
+SUMMARY:🏋️ 2027-05-28｜W25｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-28-W25-4142827093cb818b
+ 8612cfc0220b722a
+URL:https://app.notion.com/p/2027-05-28-W25-4142827093cb818b8612cfc0220b7
+ 22a
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-28｜W25｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb810791e3d3f4e68a4ea1-fitness-workout
+DTSTAMP:20261129T163100Z
+DTSTART:20270529T123000Z
+DTEND:20270529T134000Z
+SUMMARY:🏋️ 2027-05-29｜W25｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-29-W25-D-4142827093cb81
+ 0791e3d3f4e68a4ea1
+URL:https://app.notion.com/p/2027-05-29-W25-D-4142827093cb810791e3d3f4e68
+ a4ea1
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-29｜W25｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8184b0bede78aefab0d7-fitness-workout
+DTSTAMP:20261129T163000Z
+DTSTART:20270530T123000Z
+DTEND:20270530T130000Z
+SUMMARY:🏋️ 2027-05-30｜W25｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-05-30-W25-4142827093cb8184
+ b0bede78aefab0d7
+URL:https://app.notion.com/p/2027-05-30-W25-4142827093cb8184b0bede78aefab
+ 0d7
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-30｜W25｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8145a339c37138b40816-fitness-workout
+DTSTAMP:20261129T163000Z
+DTSTART:20270531T123000Z
+DTEND:20270531T134000Z
+SUMMARY:🏋️ 2027-05-31｜W26｜A·胸肩腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：靠墙\n\n【健腹轮要点】靠墙推出：面向
+ 墙站立，双手握轮推向墙面，身体前倾后收回。腰一旦
+ 塌就立刻停止该组。\n\n【练后】1 小时内补充蛋白质 30
+ -40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNotion
+  原页面：https://app.notion.com/p/2027-05-31-W26-A-4142827093cb8145a
+ 339c37138b40816
+URL:https://app.notion.com/p/2027-05-31-W26-A-4142827093cb8145a339c37138b
+ 40816
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-05-31｜W26｜A·胸
+ 肩腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8157899fe3acb611d53a-fitness-workout
+DTSTAMP:20261129T163000Z
+DTSTART:20270601T123000Z
+DTEND:20270601T134000Z
+SUMMARY:🏋️ 2027-06-01｜W26｜B·背臂腿
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-06-01-W26-B-4142827093cb81
+ 57899fe3acb611d53a
+URL:https://app.notion.com/p/2027-06-01-W26-B-4142827093cb8157899fe3acb61
+ 1d53a
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-06-01｜W26｜B·背
+ 臂腿
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb813cb4efc7af5e4f831b-fitness-workout
+DTSTAMP:20261129T163000Z
+DTSTART:20270602T123000Z
+DTEND:20270602T130000Z
+SUMMARY:🏋️ 2027-06-02｜W26｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-06-02-W26-4142827093cb813c
+ b4efc7af5e4f831b
+URL:https://app.notion.com/p/2027-06-02-W26-4142827093cb813cb4efc7af5e4f8
+ 31b
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-06-02｜W26｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8194bb2dc4e101c380c6-fitness-workout
+DTSTAMP:20261129T163000Z
+DTSTART:20270603T123000Z
+DTEND:20270603T134000Z
+SUMMARY:🏋️ 2027-06-03｜W26｜C·上肢腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-06-03-W26-C-4142827093cb81
+ 94bb2dc4e101c380c6
+URL:https://app.notion.com/p/2027-06-03-W26-C-4142827093cb8194bb2dc4e101c
+ 380c6
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-06-03｜W26｜C·上
+ 肢腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81acb4bcda200ff5e38e-fitness-workout
+DTSTAMP:20261129T163000Z
+DTSTART:20270604T123000Z
+DTEND:20270604T130000Z
+SUMMARY:🏋️ 2027-06-04｜W26｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-06-04-W26-4142827093cb81ac
+ b4bcda200ff5e38e
+URL:https://app.notion.com/p/2027-06-04-W26-4142827093cb81acb4bcda200ff5e
+ 38e
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-06-04｜W26｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb81cf9073e58ef3007e0d-fitness-workout
+DTSTAMP:20261129T163000Z
+DTSTART:20270605T123000Z
+DTEND:20270605T134000Z
+SUMMARY:🏋️ 2027-06-05｜W26｜D·手臂腿腹
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：按动作表；健腹轮须满足条件\n离心
+ 节奏：动态回放约2秒；静态不适用；核心/健腹轮见正
+ 文\n目标强度：RIR 2–3（每组做完后还剩几次力竭）\n
+ 健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-06-05-W26-D-4142827093cb81
+ cf9073e58ef3007e0d
+URL:https://app.notion.com/p/2027-06-05-W26-D-4142827093cb81cf9073e58ef30
+ 07e0d
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-06-05｜W26｜D·手
+ 臂腿腹
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT130M
+DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
+ 牛奶/蛋白粉/鸡胸）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4142827093cb8125bb60f629d0ff180b-fitness-workout
+DTSTAMP:20261129T163000Z
+DTSTART:20270606T123000Z
+DTEND:20270606T130000Z
+SUMMARY:🏋️ 2027-06-06｜W26｜恢复与观察
+DESCRIPTION: · 训练\n\n【今日动作清单】\n· 俯身哑铃划船
+  2×12\n· 单臂哑铃划船 2×12\n· 哑铃反向飞鸟 2×12\n· 哑
+ 铃二头弯举 2×12\n· 俄罗斯转体 2×16\n· 侧平板支撑 2×2
+ 0 秒\n\n组数基准：不适用\n离心节奏：不适用（恢复日
+ ）\n目标强度：RIR 不适用（每组做完后还剩几次力竭）
+ \n健腹轮档位：不适用\n\n【健腹轮要点】全程腰不能塌
+ ，塌了就退回上一档。\n\n【练后】1 小时内补充蛋白质
+  30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。\nNot
+ ion 原页面：https://app.notion.com/p/2027-06-06-W26-4142827093cb8125
+ bb60f629d0ff180b
+URL:https://app.notion.com/p/2027-06-06-W26-4142827093cb8125bb60f629d0ff1
+ 80b
+CATEGORIES:健身,训练
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:🏋️ 训练时间到：🏋️ 2027-06-06｜W26｜恢复
+ 与观察
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT90M
 DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/
  牛奶/蛋白粉/鸡胸）
 END:VALARM
