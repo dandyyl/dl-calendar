@@ -1,6 +1,8 @@
 name: Sync Notion Calendar
 
 on:
+  push:
+    branches: [verify/notion-calendar-sync]
   # 每天 UTC 16:00 = 北京时间 0:00 自动跑一次
   schedule:
     - cron: '0 16 * * *'
