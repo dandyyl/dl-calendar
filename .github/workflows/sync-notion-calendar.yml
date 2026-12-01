@@ -26,8 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      CALENDAR_MODE: generic
-      OUTFILE: calendar.ics
+      CALENDAR_MODE: ${{ vars.CALENDAR_MODE || 'fitness' }}
+      OUTFILE: ${{ vars.CALENDAR_OUTPUT || (vars.CALENDAR_MODE == 'generic' && 'calendar.ics' || 'fitness.ics') }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -44,7 +44,7 @@ jobs:
           NOTION_DATA_SOURCE_ID: ${{ secrets.NOTION_DATA_SOURCE_ID }}
           TRAIN_TIME: ${{ vars.TRAIN_TIME }}
           CALENDAR_NAME: ${{ vars.CALENDAR_NAME }}
-          CALENDAR_DATE_PROPERTY: 日期
+          CALENDAR_DATE_PROPERTY: ${{ vars.CALENDAR_DATE_PROPERTY }}
           CALENDAR_TITLE_PROPERTY: ${{ vars.CALENDAR_TITLE_PROPERTY }}
           CALENDAR_TIMEZONE: ${{ vars.CALENDAR_TIMEZONE }}
         run: |
@@ -52,6 +52,15 @@ jobs:
             echo "::error::CALENDAR_OUTPUT 必须是仓库根目录下的 .ics 文件名"
             exit 1
           fi
+          python - <<'PY'
+          import hashlib
+          import os
+          from uuid import UUID
+          value = UUID(os.environ["NOTION_DATABASE_ID"].strip()).hex
+          if hashlib.sha256(value.encode()).hexdigest() != "66af7aec9b78754f6fc82f1b88e1d0739e12f1236ec605a117ad050eb1fba738":
+              raise SystemExit("Configured database does not match the selected training table")
+          print("Configured database matches the selected training table")
+          PY
           python scripts/generate_ics.py
 
       - name: Commit and push if changed
