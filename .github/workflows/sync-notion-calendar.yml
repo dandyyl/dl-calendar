@@ -26,8 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      CALENDAR_MODE: ${{ vars.CALENDAR_MODE || 'fitness' }}
-      OUTFILE: ${{ vars.CALENDAR_OUTPUT || (vars.CALENDAR_MODE == 'generic' && 'calendar.ics' || 'fitness.ics') }}
+      CALENDAR_MODE: generic
+      OUTFILE: calendar.ics
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -44,7 +44,7 @@ jobs:
           NOTION_DATA_SOURCE_ID: ${{ secrets.NOTION_DATA_SOURCE_ID }}
           TRAIN_TIME: ${{ vars.TRAIN_TIME }}
           CALENDAR_NAME: ${{ vars.CALENDAR_NAME }}
-          CALENDAR_DATE_PROPERTY: ${{ vars.CALENDAR_DATE_PROPERTY }}
+          CALENDAR_DATE_PROPERTY: 日期
           CALENDAR_TITLE_PROPERTY: ${{ vars.CALENDAR_TITLE_PROPERTY }}
           CALENDAR_TIMEZONE: ${{ vars.CALENDAR_TIMEZONE }}
         run: |
