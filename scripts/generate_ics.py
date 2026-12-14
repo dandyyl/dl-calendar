@@ -302,9 +302,8 @@ def build_ics(sessions, train_time, protein_delay):
         "PRODID:-//WorkBuddy//Notion Fitness Plan//ZH",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
-        fold("X-WR-CALNAME:🏋️ 新手增肌 · 腹部+上肢 4 周"),
+        "X-WR-CALNAME:日程",
         "X-WR-TIMEZONE:Asia/Shanghai",
-        fold("X-WR-CALDESC:Notion 健身计划训练课，双重提醒：训练开始 + 练后补蛋白质"),
         # 提示客户端刷新间隔（iOS 不完全遵守，但写了无害）
         "X-PUBLISHED-TTL:PT12H",
         "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
@@ -319,38 +318,21 @@ def build_ics(sessions, train_time, protein_delay):
         start = datetime(y, m, d, train_time[0], train_time[1], tzinfo=CST)
         end = start + timedelta(minutes=s["dur"])
 
-        body = [f"{s['week']} · {s['kind']}", "", "【今日动作清单】"]
-        body.extend("· " + e for e in s["ex"])
-        body += ["",
-                 "组数基准：" + s["sets"],
-                 "离心节奏：" + s["ecc"],
-                 "目标强度：RIR " + s["rir"] + "（每组做完后还剩几次力竭）",
-                 "健腹轮档位：" + s["wheel"],
-                 "",
-                 "【健腹轮要点】" + WHEEL_TIP.get(s["wheel"], "全程腰不能塌，塌了就退回上一档。"),
-                 "",
-                 "【练后】1 小时内补充蛋白质 30-40g，并在 Notion 打卡日志里记录实际组数与 RIR。",
-                 "Notion 原页面：" + s["url"]]
-
-        summary = "🏋️ " + s["title"]
         lines += [
             "BEGIN:VEVENT",
             "UID:{0}-fitness-workout".format(s["uid"]),
             "DTSTAMP:" + (s.get("timestamp") or stamp(datetime.now(CST))),
             "DTSTART:" + stamp(start),
             "DTEND:" + stamp(end),
-            fold("SUMMARY:" + esc(summary)),
-            fold("DESCRIPTION:" + esc("\n".join(body))),
-            fold("URL:" + s["url"]),
-            "CATEGORIES:健身,训练",
+            "SUMMARY:日程",
             "STATUS:CONFIRMED",
             "TRANSP:OPAQUE",
             "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:PT0M",
-            fold("DESCRIPTION:" + esc("🏋️ 训练时间到：" + summary)),
+            "DESCRIPTION:日程提醒",
             "END:VALARM",
             "BEGIN:VALARM", "ACTION:DISPLAY",
             "TRIGGER;RELATED=START:PT{0}M".format(s["dur"] + protein_delay),
-            fold("DESCRIPTION:🥛 练完该补蛋白质了，1 小时内 30-40g（鸡蛋/牛奶/蛋白粉/鸡胸）"),
+            "DESCRIPTION:后续提醒",
             "END:VALARM",
             "END:VEVENT",
         ]
@@ -471,6 +453,8 @@ def main():
     outfile = args.out or (default_file if args.mock else env("OUTFILE", default_file))
     if not os.path.isabs(outfile):
         outfile = os.path.join(REPO_ROOT, outfile)
+    if generic and Path(outfile).name.lower() == "fitness.ics":
+        ap.error("通用模式不能覆盖公开的精简订阅 fitness.ics")
     train_time = parse_hhmm(args.time or env("TRAIN_TIME", "20:00"))
     try:
         protein_delay = args.delay if args.delay is not None else \

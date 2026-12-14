@@ -9,14 +9,24 @@ import generate_ics as calendar
 
 
 class CalendarTests(unittest.TestCase):
-    def test_fitness_long_notion_url(self):
+    def test_public_fitness_feed_hides_notion_details(self):
         url = "https://www.notion.so/" + "training-" * 20
         session = dict(date="2026-11-30", dur=30, week="", kind="A",
                        ex=[], sets="", ecc="", rir="", wheel="", url=url,
                        title="测试", uid="fitness-event")
         result = calendar.build_ics([session], (20, 30), 60)
         self.assertEqual(calendar.verify(result), (1, 2, []))
-        self.assertIn("URL:" + url, result.replace("\r\n ", ""))
+        self.assertNotIn(url, result)
+        self.assertNotIn("URL:", result)
+        self.assertNotIn("CATEGORIES:", result)
+        self.assertNotIn("X-WR-CALDESC:", result)
+        self.assertNotIn("测试", result)
+        self.assertEqual(result.count("DESCRIPTION:"), 2)
+        self.assertIn("SUMMARY:日程", result)
+        self.assertIn("DTSTART:20261130T123000Z", result)
+        self.assertIn("DTEND:20261130T130000Z", result)
+        self.assertIn("TRIGGER:PT0M", result)
+        self.assertIn("TRIGGER;RELATED=START:PT90M", result)
         self.assertIn("UID:fitness-event-fitness-workout", result)
 
     def test_generic_dates_and_stable_output(self):
